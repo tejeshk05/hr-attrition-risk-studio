@@ -1,0 +1,21 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS / Office / OneNote artifacts
+.DS_Store
+Thumbs.db
+*.onetoc2
+
+# Local environment & secrets
+.env
+.streamlit/secrets.toml
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
