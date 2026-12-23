@@ -22,10 +22,6 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-## Deploy on Streamlit Community Cloud
+## Live Demo
 
-1. Go to https://share.streamlit.io
-2. Click **Create app** and select this repository (`tejeshk05/hr-attrition-risk-studio`).
-3. Set branch to `main` and main file path to `app.py`.
-4. (Recommended) Choose **Python 3.12** under *Advanced settings*.
-5. Click **Deploy**.
+https://hr-attrition-risk-studio-tejesh.streamlit.app/
