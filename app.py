@@ -183,6 +183,19 @@ with st.sidebar:
         icon="🤝",
     )
 
+    st.divider()
+    st.markdown(
+        f"""
+        <div style="font-size:0.8rem;line-height:1.5;color:{SLATE_MUTED};">
+          <div style="font-weight:700;color:{SLATE};">Built by D.Tejesh Kumar</div>
+          <a href="https://github.com/tejeshk05" target="_blank" style="color:{TEAL};text-decoration:none;font-weight:600;">
+            github.com/tejeshk05
+          </a>
+        </div>
+        """,
+        unsafe_allow_html=True,
+    )
+
 # ── Executive Hero Header ────────────────────────────────────────────────────
 ot_yes_rate = float((data.loc[data["OverTime"] == "Yes", "Attrition"] == "Yes").mean())
 ot_no_rate = float((data.loc[data["OverTime"] == "No", "Attrition"] == "Yes").mean())
